@@ -1,0 +1,104 @@
+/* index.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #fff;
+  color: #000;
+}
+
+/* Esto es para que los títulos y botones sigan tu estética */
+h1, h2, h3 {
+  color: #e91e63; /* Rosa principal */
+}
+
+button {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #e91e63;
+}
+/* ----- Hero Section ----- */
+.hero {
+  text-align: center;
+  padding: 5rem 1rem;
+}
+.hero h1 {
+  font-size: 2.5rem;
+  color: #e91e63;
+}
+.hero p {
+  margin: 1rem 0;
+  font-size: 1.2rem;
+}
+.hero button {
+  background-color: #e91e63;
+  color: #fff;
+}
+.hero button:hover {
+  background-color: #000;
+}
+
+/* reseteo básico (opcional ya incluido en styles, pero lo dejo simple) */
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:'Poppins',sans-serif;
+  background-color:#fff;
+  color:#333;
+}
+a{
+  text-decoration:none;
+  color:inherit;
+}
+/* ----- Navbar ----- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #fff5f8;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.navbar .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #8b004d;
+}
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+}
+.nav-links li {
+  cursor: pointer;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+.nav-links li:hover {
+  color: #e91e63;
+}
+/* ----- Footer ----- */
+.footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #ffe4ec;
+  border-top: 2px solid #8b004d;
+  margin-top: 2rem;
+}
+.footer p {
+  color: #8b004d;
+  font-size: 0.9rem;
+}
+.hero button:hover {
+  background-color: #ff4fa3;
+}

@@ -1,0 +1,207 @@
+/* ----- Navbar ----- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #ffe4ec; /* rosa claro */
+  border-bottom: 2px solid #8b004d; /* detalle bordo */
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #8b004d;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+}
+
+.nav-links li {
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links li:hover {
+  color: #8b004d;
+}
+
+/* ----- Hero ----- */
+.hero {
+  text-align: center;
+  padding: 5rem 1rem;
+  background-color: #fff;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  color: #8b004d;
+}
+
+.hero p {
+  margin: 1rem 0;
+  font-size: 1.2rem;
+}
+
+.hero button {
+  background-color: #ff4fa3;
+  color: #fff;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero button:hover {
+  background-color: #8b004d;
+}
+
+/* ----- Services ----- */
+.services {
+  padding: 3rem 1rem;
+  text-align: center;
+  background-color: #fff5f8;
+}
+
+.services h2 {
+  color: #8b004d;
+  margin-bottom: 2rem;
+}
+
+.service-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.service-item {
+  width: 200px;
+  background: #fff;
+  border: 1px solid #ffc6da;
+  border-radius: 8px;
+  padding: 1.5rem;
+  transition: 0.3s;
+}
+
+.service-item:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* ----- Footer ----- */
+.footer {
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+  padding: 1.5rem 0;
+  font-size: 0.9rem;
+}
+:root{
+  --rosa: #ff9ecb;
+  --bordo: #7b2030;
+  --negro: #121212;
+  --blanco: #ffffff;
+  --gris: #f5f5f5;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: Inter, Poppins, sans-serif;
+  background:var(--blanco);
+  color:var(--negro);
+  -webkit-font-smoothing:antialiased;
+}
+
+/* NAV */
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:12px 20px;
+  background:var(--negro);
+  color:var(--blanco);
+}
+.logo{color:var(--rosa);cursor:pointer}
+.nav-links{display:flex;gap:14px;list-style:none;align-items:center}
+.nav-links a{color:var(--blanco);text-decoration:none}
+.primary{background:var(--rosa);color:var(--negro);border:none;padding:8px 12px;border-radius:8px;cursor:pointer}
+.ghost{background:transparent;color:var(--blanco);border:1px solid rgba(255,255,255,0.15);padding:6px 10px;border-radius:6px;cursor:pointer}
+
+/* HERO */
+.hero{padding:60px 20px;text-align:center;background:linear-gradient(180deg,var(--gris),var(--blanco))}
+.hero h2{color:var(--bordo);font-size:2rem;margin-bottom:8px}
+.hero p{max-width:700px;margin:0 auto 16px}
+
+/* Container */
+.container{max-width:1100px;margin:30px auto;padding:0 16px}
+
+/* Grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
+.card{background:var(--blanco);border:1px solid #eee;padding:14px;border-radius:10px;display:flex;flex-direction:column;align-items:center}
+.card-img{width:120px;height:120px;object-fit:contain;margin-bottom:8px}
+.card h3{font-size:0.95rem;margin:6px 0}
+.price{font-weight:700;color:var(--bordo)}
+
+/* Actions */
+.card-actions{display:flex;gap:8px;margin-top:10px;align-items:center}
+
+/* Product detail */
+.product-detail{display:flex;gap:24px;align-items:flex-start}
+.product-detail img{max-width:300px;object-fit:contain}
+.detail-info{max-width:700px}
+
+/* Cart list */
+.cart-list{list-style:none;padding:0;margin:10px 0;display:flex;flex-direction:column;gap:10px}
+.cart-item{display:flex;gap:12px;align-items:center;border:1px solid #eee;padding:8px;border-radius:8px}
+.cart-item img{width:64px;height:64px;object-fit:contain}
+.total{font-weight:800;margin-top:8px}
+.cart-actions{display:flex;gap:10px;margin-top:12px}
+
+/* Footer simple */
+footer{background:var(--negro);color:var(--blanco);text-align:center;padding:18px 10px;margin-top:40px}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: #fff;
+  color: #333;
+}
+
+.home {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 80vh;
+  background: linear-gradient(135deg, #f8c8dc, #fff);
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  color: #c2185b;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: #333;
+  margin: 10px 0 20px;
+}
+
+.btn-primary {
+  background-color: #c2185b;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: #a01347;
+}
